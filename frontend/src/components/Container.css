@@ -1,0 +1,73 @@
+.container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.container--center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Max width variants */
+.container--max-width-sm {
+  max-width: 640px;
+}
+
+.container--max-width-md {
+  max-width: 768px;
+}
+
+.container--max-width-lg {
+  max-width: 1024px;
+}
+
+.container--max-width-xl {
+  max-width: 1200px;
+}
+
+.container--max-width-full {
+  max-width: none;
+}
+
+/* Padding variants */
+.container--padding-none {
+  padding: 0;
+}
+
+.container--padding-small {
+  padding: 1rem;
+}
+
+.container--padding-medium {
+  padding: 1rem;
+}
+
+.container--padding-large {
+  padding: 2rem;
+}
+
+/* Responsive padding */
+@media (min-width: 768px) {
+  .container--padding-medium {
+    padding: 2rem;
+  }
+  
+  .container--padding-large {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container--padding-large {
+    padding: 3rem;
+  }
+}
+
+/* Mobile landscape */
+@media (max-height: 500px) and (orientation: landscape) {
+  .container--padding-medium,
+  .container--padding-large {
+    padding: 0.5rem;
+  }
+}
